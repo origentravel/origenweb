@@ -8,24 +8,112 @@ export const DESTINATIONS: Destination[] = [
   {
     id: "dest-quindio",
     name: {
-      es: "Quindío & Corazón Cafetero",
-      en: "Quindío & Coffee Heartland",
+      es: "Quindío · Corazón del Eje Cafetero",
+      en: "Quindío · Heart of the Coffee Region",
     },
     slug: "quindio",
     region: "eje-cafetero",
     tagline: {
-      es: "Montañas de niebla, fincas con alma y calma entre cafetales",
-      en: "Misty mountains, soulful fincas, and serenity among coffee hills",
+      es: "Parte esencial del Eje Cafetero: fincas con alma, montañas de niebla y café de especialidad",
+      en: "Essential heart of Colombia's Coffee Axis: soulful fincas, misty hills & specialty coffee",
     },
     shortDescription: {
-      es: "Nuestro territorio de origen. Un refugio verde entre palmas de cera, aguas cristalinas y familias anfitrionas donde el tiempo vuelve a su ritmo natural.",
-      en: "Our homeland. A lush refuge of wax palms, clear mountain streams, and welcoming local families where time returns to its natural rhythm.",
+      es: "El Quindío, joya del Eje Cafetero colombiano, reúne pueblos de arquitectura tradicional en bahareque, parques temáticos cafeteros, tiendas de café de especialidad y reservas naturales llenas de calma.",
+      en: "Quindío, jewel of Colombia's Coffee Axis (Eje Cafetero), brings together traditional bahareque towns, coffee parks, specialty coffee bars, and peaceful nature reserves.",
     },
     heroImage: {
       src: "/images/destino-quindio.jpg",
-      alt: "Finca tradicional entre montañas verdes y cafetales en el Quindío",
+      alt: "Finca tradicional entre montañas verdes y cafetales en el Quindío, Eje Cafetero",
     },
     order: 1,
+  },
+  {
+    id: "dest-salento-cocora",
+    name: {
+      es: "Salento & Valle de Cocora",
+      en: "Salento & Cocora Valley",
+    },
+    slug: "salento-cocora",
+    region: "eje-cafetero",
+    tagline: {
+      es: "Palmas de cera al amanecer, calles reales y arquitectura antigua cafetera",
+      en: "Wax palms at sunrise, heritage streets & traditional coffee architecture",
+    },
+    shortDescription: {
+      es: "El pueblo más emblemático del Quindío y puerta al Valle de Cocora. Casas de bahareque con balcones coloridos, talleres artesanales y senderos tranquilos entre bosques de palma de cera.",
+      en: "Quindío's most iconic heritage town and gateway to Cocora Valley. Traditional bahareque houses with colorful balconies, artisan workshops, and serene wax palm trails.",
+    },
+    heroImage: {
+      src: "/images/hero-cocora.jpg",
+      alt: "Valle de Cocora y Salento al amanecer en el Eje Cafetero",
+    },
+    order: 2,
+  },
+  {
+    id: "dest-salento",
+    name: {
+      es: "Salento",
+      en: "Salento",
+    },
+    slug: "salento",
+    region: "eje-cafetero",
+    tagline: {
+      es: "Tradición viva, Calle Real y miradores entre montañas",
+      en: "Living heritage, Calle Real & mountain viewpoints",
+    },
+    shortDescription: {
+      es: "Recorre a paso lento la Calle Real, sus casonas antiguas cafeteras, tiendas de café de especialidad y miradores naturales rodeados de neblina y aves.",
+      en: "Stroll slowly along Calle Real, admire antique coffee-era mansions, specialty coffee houses, and misty mountain viewpoints.",
+    },
+    heroImage: {
+      src: "/images/destino-quindio.jpg",
+      alt: "Arquitectura tradicional cafetera en Salento, Quindío",
+    },
+    order: 3,
+  },
+  {
+    id: "dest-filandia",
+    name: {
+      es: "Filandia",
+      en: "Filandia",
+    },
+    slug: "filandia",
+    region: "eje-cafetero",
+    tagline: {
+      es: "La Colina Iluminada: balcones coloniales, cestería y bosques nativos",
+      en: "The Illuminated Hill: colonial balconies, basketry & native forests",
+    },
+    shortDescription: {
+      es: "Pueblo encantador del Quindío reconocido por su arquitectura antigua cafetera impecablemente conservada, maestros artesanos de cestería en bejuco y reservas naturales con monos aulladores.",
+      en: "Charming Quindío town celebrated for impeccably preserved coffee-era architecture, master basket weavers, and native forest reserves.",
+    },
+    heroImage: {
+      src: "/images/exp-quindio-mujeres.jpg",
+      alt: "Tradición cafetera y paisaje verde en Filandia, Quindío",
+    },
+    order: 4,
+  },
+  {
+    id: "dest-buenavista",
+    name: {
+      es: "Buenavista",
+      en: "Buenavista",
+    },
+    slug: "buenavista",
+    region: "eje-cafetero",
+    tagline: {
+      es: "Mirador natural del Quindío, cafés de altura y calma cordillerana",
+      en: "Natural balcony of Quindío, high-altitude coffee & Andean serenity",
+    },
+    shortDescription: {
+      es: "En lo alto de la cordillera en el Eje Cafetero, Buenavista ofrece vistas panorámicas incomparables, arquitectura campesina tradicional y tiendas de café de especialidad con distintos métodos de preparación.",
+      en: "Perched high in the Andes of the Coffee Axis, Buenavista offers sweeping panoramic views, traditional rural architecture, and specialty coffee bars with diverse brewing methods.",
+    },
+    heroImage: {
+      src: "/images/destino-quindio.jpg",
+      alt: "Paisaje de cordillera y cafetales de altura en Buenavista, Quindío",
+    },
+    order: 5,
   },
   {
     id: "dest-andes",
@@ -47,28 +135,6 @@ export const DESTINATIONS: Destination[] = [
       src: "/images/sostenibilidad-naturaleza.jpg",
       alt: "Bosque de niebla andino con arroyo y vegetación nativa",
     },
-    order: 2,
-  },
-  {
-    id: "dest-cocora",
-    name: {
-      es: "Salento & Valle de Cocora",
-      en: "Salento & Cocora Valley",
-    },
-    slug: "salento-cocora",
-    region: "eje-cafetero",
-    tagline: {
-      es: "Más allá de la postal: senderos secretos al amanecer",
-      en: "Beyond the postcard: quiet trails at sunrise",
-    },
-    shortDescription: {
-      es: "Recorridos en horarios tranquilos junto a guías locales para contemplar el bosque de palma de cera desde la calma y el respeto ecológico.",
-      en: "Early-morning routes led by local guides to experience the wax palm forest in stillness and ecological respect.",
-    },
-    heroImage: {
-      src: "/images/hero-cocora.jpg",
-      alt: "Valle de Cocora al amanecer con palmas de cera y niebla dorada",
-    },
-    order: 3,
+    order: 6,
   },
 ];

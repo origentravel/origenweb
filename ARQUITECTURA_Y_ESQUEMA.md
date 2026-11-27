@@ -106,7 +106,7 @@ El sitio soporta español (`es`, idioma por defecto) e inglés (`en`) bajo rutas
 | `/[locale]` | **Inicio (Home)** | Hero panorámico editable, *Esencia Origen* (6 pilares de transformación y sostenibilidad), carrusel de *Experiencias Curadas*, *Nuestro Propósito* (Armenia, Quindío), Testimonios reales, Marcas Aliadas y Footer. |
 | `/[locale]/experiencias` | **Experiencias / Planes** | Catálogo filtrable por **Tipo** (*Bienestar, Naturaleza, Cultura Local, Sostenibilidad*), **Duración** y **Destino**. |
 | `/[locale]/experiencias/[slug]` | **Detalle de Plan** | Galería HD, resumen ejecutivo, duración y nivel de inmersión, tarifa referencial (*"Desde..."* o *"A la medida"*), **itinerario acordeón día a día**, qué incluye / no incluye, recomendaciones y CTA directo a WhatsApp. |
-| `/[locale]/destinos` | **Destinos** | Regiones de Colombia (Eje Cafetero / Quindío, Pacífico, Caribe, Amazonía, Andes) con enfoque en turismo receptivo consciente. |
+| `/[locale]/destinos` | **Destinos** | Principalmente Quindio con enfoque en turismo receptivo consciente. |
 | `/[locale]/sostenibilidad` | **Sostenibilidad y Propósito** | Acciones concretas de conservación, compensación de huella de carbono, turismo regenerativo e impacto en comunidades locales. |
 | `/[locale]/nosotros` | **Nosotros** | Historia de Origen Travel Colombia, filosofía de marca y equipo directivo (**Tatiana Velásquez** y **Erika Mejia**). |
 | `/[locale]/contacto` | **Contacto** | Formulario de diseño de viaje a la medida, acceso directo a WhatsApp Business y datos de oficina en Armenia, Quindío. |
@@ -121,7 +121,7 @@ Todos los textos están estructurados en formato bilingüe (`es` / `en`) y tipad
 | :--- | :--- |
 | `src/content/site.ts` | Nombre comercial, número de WhatsApp (`573107269107`), mensaje general, teléfono, correo (`origentravelcolombia@gmail.com`), redes (`@origentravelcolombia`), datos legales (**RNT `290417`**, **NIT `1094894744-1`**, Ley 679/2001 y 1336/2009) y SEO global. |
 | `src/content/home.ts` | Banner Hero (imagen/video, titular, subtítulo, botón CTA), manifiesto de la semilla, los 6 pilares de *Esencia Origen*, *Nuestro Propósito* y el bloque de confianza para mujeres viajeras. |
-| `src/content/destinations.ts` | Lista de destinos de Colombia (`Quindío`, `Bosques de Niebla`, `Salento & Valle de Cocora`) con su región, descripción y fotografía. |
+| `src/content/destinations.ts` | Lista de destinos principales en Quindio, Colombia (`Salento`, `Salento & Valle de Cocora`,`Filandia`, `Buenavista` ) con su región, descripción y fotografía. |
 | `src/content/experiences.ts` | Catálogo de planes y experiencias: título, destino, categorías, duración, nivel de inmersión, galería, itinerario día a día, incluye / no incluye, recomendaciones, tarifa base opcional (*"A cotizar a la medida"* si está vacía) y mensaje WhatsApp personalizado. |
 | `src/content/pages.ts` | Contenido de **Sostenibilidad** (compromisos y huella de carbono), **Nosotros** (*Tatiana Velásquez* y *Erika Mejia*), **Testimonios reales** (`TESTIMONIALS = []`) y **Marcas Aliadas** (`PARTNERS = []`). |
 

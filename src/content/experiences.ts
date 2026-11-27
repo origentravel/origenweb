@@ -14,7 +14,10 @@ export const EXPERIENCES: Experience[] = [
     slug: "quindio-esencial-mujeres-viajeras",
     destination: {
       id: "dest-quindio",
-      name: { es: "Quindío & Corazón Cafetero", en: "Quindío & Coffee Heartland" },
+      name: {
+        es: "Quindío · Corazón del Eje Cafetero",
+        en: "Quindío · Heart of the Coffee Region",
+      },
       slug: "quindio",
       region: "eje-cafetero",
     },
@@ -45,19 +48,19 @@ export const EXPERIENCES: Experience[] = [
       },
       {
         src: "/images/destino-quindio.jpg",
-        alt: "Arquitectura tradicional entre cafetales",
+        alt: "Arquitectura tradicional entre cafetales del Eje Cafetero",
       },
     ],
     summary: {
-      es: "Una experiencia pensada para mujeres que desean recorrer el Quindío de una manera diferente: segura, pausada y rodeada de naturaleza, café de origen y círculos de bienestar.",
-      en: "A journey crafted for women who wish to experience Quindío differently: safe, unhurried, and surrounded by nature, origin coffee, and wellness circles.",
+      es: "Una experiencia pensada para mujeres que desean recorrer el Quindío —corazón del Eje Cafetero— de una manera diferente: segura, pausada y rodeada de naturaleza, café de especialidad y círculos de bienestar.",
+      en: "A journey crafted for women who wish to experience Quindío —heart of Colombia's Coffee Axis— differently: safe, unhurried, and surrounded by nature, specialty coffee, and wellness circles.",
     },
     itinerary: [
       {
         dayNumber: 1,
         title: {
-          es: "Llegada al Quindío y círculo de bienvenida",
-          en: "Arrival in Quindío & welcome circle",
+          es: "Llegada al Eje Cafetero y círculo de bienvenida",
+          en: "Arrival in the Coffee Axis & welcome circle",
         },
         description: {
           es: "Recepción personalizada en Armenia y traslado a finca boutique entre cafetales. Tarde de infusiones aromáticas, descanso y cena consciente de bienvenida.",
@@ -67,23 +70,23 @@ export const EXPERIENCES: Experience[] = [
       {
         dayNumber: 2,
         title: {
-          es: "Amanecer en Cocora y baño de bosque",
-          en: "Sunrise in Cocora & forest bathing",
+          es: "Amanecer en Salento, Valle de Cocora y baño de bosque",
+          en: "Sunrise in Salento, Cocora Valley & forest bathing",
         },
         description: {
-          es: "Salida temprana para caminar en calma entre palmas de cera antes de las multitudes, seguida de práctica guiada de respiración y almuerzo local en finca.",
-          en: "Early departure for a peaceful walk among wax palms before the crowds, followed by guided breathwork and a farm-to-table lunch.",
+          es: "Salida temprana para caminar en calma entre palmas de cera antes de las multitudes, visita a Salento y su arquitectura antigua cafetera, seguida de práctica guiada de respiración y almuerzo local.",
+          en: "Early departure for a peaceful walk among wax palms before the crowds, visit to Salento's heritage architecture, followed by guided breathwork and a farm-to-table lunch.",
         },
       },
       {
         dayNumber: 3,
         title: {
-          es: "Mujeres caficultoras, cata sensorial y autocuidado",
-          en: "Women coffee growers, sensory tasting & self-care",
+          es: "Mujeres caficultoras, cata y tiendas de café de especialidad",
+          en: "Women coffee growers, cupping & specialty coffee bars",
         },
         description: {
-          es: "Encuentro íntimo con productoras locales de café especial, taller artesanal y tarde libre de spa natural o lectura frente a la montaña.",
-          en: "Intimate encounter with local women specialty coffee producers, artisan workshop, and an afternoon of natural spa or mountain reading.",
+          es: "Encuentro íntimo con productoras locales de café especial en el Quindío, recorrido por tiendas de café de especialidad con distintos métodos de preparación (V60, Chemex, prensa y sifón) y tarde de autocuidado.",
+          en: "Intimate encounter with local women specialty coffee producers in Quindío, tour of specialty coffee shops featuring diverse brewing methods (V60, Chemex, French press, siphon), and an afternoon of self-care.",
         },
       },
       {
@@ -112,8 +115,8 @@ export const EXPERIENCES: Experience[] = [
         en: "Continuous guidance and private local transfers",
       },
       {
-        es: "Experiencias de café de origen, bienestar y siembra nativa",
-        en: "Origin coffee, wellness, and native tree-planting sessions",
+        es: "Experiencias de café de especialidad, bienestar y siembra nativa",
+        en: "Specialty coffee, wellness, and native tree-planting sessions",
       },
     ],
     notIncluded: [
@@ -129,6 +132,140 @@ export const EXPERIENCES: Experience[] = [
     recommendations: {
       es: "Llevar calzado cómodo para senderismo suave, chaqueta ligera para las mañanas frescas de montaña, bloqueador solar biodegradable y ropa cómoda para sesiones de respiración.",
       en: "Bring comfortable shoes for gentle hiking, a light jacket for cool mountain mornings, biodegradable sunscreen, and relaxed clothing for breathwork.",
+    },
+    priceFrom: null,
+    currency: "COP",
+  },
+  {
+    id: "exp-cultura-cafetera",
+    title: {
+      es: "Ruta del Café en el Eje Cafetero: Parque del Café, Fincas y Métodos",
+      en: "Coffee Axis Route: Parque del Café, Fincas & Brewing Methods",
+    },
+    slug: "raices-del-cafe-quindio",
+    destination: {
+      id: "dest-quindio",
+      name: {
+        es: "Quindío · Corazón del Eje Cafetero",
+        en: "Quindío · Heart of the Coffee Region",
+      },
+      slug: "quindio",
+      region: "eje-cafetero",
+    },
+    categories: ["cultura-local", "sostenibilidad", "mujeres-viajeras"],
+    audienceFocus: {
+      es: "Amantes del café, arquitectura tradicional y cultura del Eje Cafetero",
+      en: "Lovers of specialty coffee, heritage architecture & Coffee Axis culture",
+    },
+    durationLabel: {
+      es: "5 días / 4 noches",
+      en: "5 days / 4 nights",
+    },
+    durationDays: 5,
+    immersionLevel: "profunda",
+    isFeatured: true,
+    coverImage: {
+      src: "/images/destino-quindio.jpg",
+      alt: "Finca cafetera tradicional del Quindío en el corazón del Eje Cafetero",
+    },
+    gallery: [
+      {
+        src: "/images/destino-quindio.jpg",
+        alt: "Paisaje Cultural Cafetero del Quindío",
+      },
+      {
+        src: "/images/hero-cocora.jpg",
+        alt: "Palmas de cera en Salento y Valle de Cocora",
+      },
+    ],
+    summary: {
+      es: "Inmersión completa en el Quindío como parte esencial del Eje Cafetero: recorrido del café en fincas tradicionales, jornada en el Parque del Café, cata en tiendas de café de especialidad con distintos métodos de preparación y visita a Salento, Filandia y Buenavista.",
+      en: "Complete immersion in Quindío as the heart of Colombia's Coffee Axis: farm-to-cup coffee tour, visit to Parque del Café, specialty coffee shop tastings across brewing methods, and heritage towns Salento, Filandia, and Buenavista.",
+    },
+    itinerary: [
+      {
+        dayNumber: 1,
+        title: {
+          es: "Llegada al Quindío y primer encuentro cafetero",
+          en: "Arrival in Quindío & first coffee gathering",
+        },
+        description: {
+          es: "Instalación en finca de arquitectura tradicional del Eje Cafetero y bienvenida con cata introductoria de cafés de origen quindiano.",
+          en: "Check-in at a traditional Coffee Axis finca and welcome tasting of single-origin Quindío coffees.",
+        },
+      },
+      {
+        dayNumber: 2,
+        title: {
+          es: "Recorrido del café en finca y tiendas de café de especialidad",
+          en: "Farm coffee tour & specialty coffee brewing bars",
+        },
+        description: {
+          es: "Caminata entre cafetales bajo sombra para conocer todo el proceso del grano (siembra, cosecha, beneficio y tostión). En la tarde, ruta por tiendas de café de especialidad para degustar distintos métodos de preparación: V60, Chemex, prensa francesa, aeropress y sifón japonés.",
+          en: "Walk through shade-grown coffee plots learning the full seed-to-cup process. In the afternoon, curated hop across specialty coffee bars exploring different brewing methods: V60, Chemex, French press, AeroPress, and siphon.",
+        },
+      },
+      {
+        dayNumber: 3,
+        title: {
+          es: "Parque del Café e historia viva del Eje Cafetero",
+          en: "Parque del Café & living history of the Coffee Axis",
+        },
+        description: {
+          es: "Día dedicado al emblemático Parque del Café en Montenegro, Quindío: museos del café, senderos botánicos, arquitectura tradicional cafetera, espectáculos culturales y atracciones rodeadas de paisaje verde.",
+          en: "Full day at the iconic Parque del Café in Montenegro, Quindío: coffee museums, botanical trails, traditional coffee-region architecture, cultural shows, and scenic attractions.",
+        },
+      },
+      {
+        dayNumber: 4,
+        title: {
+          es: "Pueblos con encanto: Salento, Valle de Cocora, Filandia y Buenavista",
+          en: "Heritage towns: Salento, Cocora Valley, Filandia & Buenavista",
+        },
+        description: {
+          es: "Recorrido sereno por Salento y el Valle de Cocora al amanecer, cestería tradicional y balcones antiguos en Filandia, y cierre al atardecer en los miradores cafeteros de Buenavista.",
+          en: "Peaceful morning in Salento and Cocora Valley, traditional basketry and antique balconies in Filandia, and sunset views over high-altitude coffee farms in Buenavista.",
+        },
+      },
+      {
+        dayNumber: 5,
+        title: {
+          es: "Mañana libre entre cafetales y despedida",
+          en: "Free morning among coffee hills & farewell",
+        },
+        description: {
+          es: "Tiempo para disfrutar una última taza filtrada frente a las montañas del Quindío y traslado privado de salida.",
+          en: "Time to savor one last pour-over cup facing the Quindío mountains and private departure transfer.",
+        },
+      },
+    ],
+    included: [
+      {
+        es: "4 noches de hospedaje en fincas rurales seleccionadas",
+        en: "4 nights at handpicked rural coffee fincas",
+      },
+      {
+        es: "Entrada al Parque del Café, recorrido del café y cata de métodos",
+        en: "Parque del Café admission, coffee farm tour & brewing methods tasting",
+      },
+      {
+        es: "Ruta por Salento, Valle de Cocora, Filandia y Buenavista",
+        en: "Guided route through Salento, Cocora Valley, Filandia & Buenavista",
+      },
+      {
+        es: "Transporte privado local y acompañamiento continuo",
+        en: "Private local transport and continuous support",
+      },
+    ],
+    notIncluded: [
+      {
+        es: "Tiquetes aéreos y almuerzos libres no detallados",
+        en: "Flights and unspecified meals",
+      },
+    ],
+    recommendations: {
+      es: "Ideal para quienes quieren vivir la cultura cafetera del Quindío en profundidad, desde la tradición campesina hasta las barras modernas de café de especialidad.",
+      en: "Ideal for travelers wanting to experience Quindío's coffee culture deeply, from traditional farming roots to modern specialty coffee bars.",
     },
     priceFrom: null,
     currency: "COP",
@@ -173,8 +310,8 @@ export const EXPERIENCES: Experience[] = [
       },
     ],
     summary: {
-      es: "Diseñado para grupos pequeños de bienestar, amigas o facilitadoras que buscan un entorno natural privado en el Quindío para pausar, reconectar y cuidar el entorno.",
-      en: "Designed for small wellness groups, friends, or facilitators seeking a private natural sanctuary in Quindío to pause, reconnect, and care for the land.",
+      es: "Diseñado para grupos pequeños de bienestar, amigas o facilitadoras que buscan un entorno natural privado en el Quindío y el Eje Cafetero para pausar, reconectar y cuidar el entorno.",
+      en: "Designed for small wellness groups, friends, or facilitators seeking a private natural sanctuary in Quindío and the Coffee Axis to pause, reconnect, and care for the land.",
     },
     itinerary: [
       {
@@ -234,133 +371,6 @@ export const EXPERIENCES: Experience[] = [
     recommendations: {
       es: "Ideal para grupos de 4 a 12 personas. Podemos adaptar horarios y sesiones si vienes con tu propio facilitador o terapeuta.",
       en: "Ideal for groups of 4 to 12 guests. We can tailor schedules and sessions if you travel with your own facilitator.",
-    },
-    priceFrom: null,
-    currency: "COP",
-  },
-  {
-    id: "exp-cultura-cafetera",
-    title: {
-      es: "Raíces del Café: Cultura Viva en el Quindío",
-      en: "Coffee Roots: Living Culture in Quindío",
-    },
-    slug: "raices-del-cafe-quindio",
-    destination: {
-      id: "dest-cocora",
-      name: { es: "Salento & Valle de Cocora", en: "Salento & Cocora Valley" },
-      slug: "salento-cocora",
-      region: "eje-cafetero",
-    },
-    categories: ["cultura-local", "sostenibilidad", "mujeres-viajeras"],
-    audienceFocus: {
-      es: "Viajeras y viajeros que buscan historia y autenticidad",
-      en: "Travelers seeking history and local authenticity",
-    },
-    durationLabel: {
-      es: "5 días / 4 noches",
-      en: "5 days / 4 nights",
-    },
-    durationDays: 5,
-    immersionLevel: "profunda",
-    isFeatured: true,
-    coverImage: {
-      src: "/images/destino-quindio.jpg",
-      alt: "Finca cafetera tradicional del Quindío rodeada de montañas",
-    },
-    gallery: [
-      {
-        src: "/images/destino-quindio.jpg",
-        alt: "Paisaje Cultural Cafetero del Quindío",
-      },
-      {
-        src: "/images/hero-cocora.jpg",
-        alt: "Palmas de cera en el Valle de Cocora",
-      },
-    ],
-    summary: {
-      es: "Un viaje lento por pueblos cordilleranos, talleres de cerámica y cestería quindiana, fincas agroecológicas y senderos poco transitados del Quindío.",
-      en: "A slow journey through Andean coffee towns, Quindío ceramics and basketry workshops, agroecological farms, and quiet mountain trails.",
-    },
-    itinerary: [
-      {
-        dayNumber: 1,
-        title: {
-          es: "Llegada al Paisaje Cultural Cafetero",
-          en: "Arrival in the Coffee Cultural Landscape",
-        },
-        description: {
-          es: "Instalación en hospedaje rural con encanto y tarde de conversación alrededor de una taza de café filtrado.",
-          en: "Check-in at a charming rural stay and afternoon conversation over locally brewed specialty coffee.",
-        },
-      },
-      {
-        dayNumber: 2,
-        title: {
-          es: "Oficios tradicionales y gastronomía de origen",
-          en: "Traditional crafts & origin gastronomy",
-        },
-        description: {
-          es: "Visita a taller de artesanía en fibra natural y cocina tradicional en fogón campesino.",
-          en: "Visit to a natural-fiber craft workshop and traditional countryside cooking session.",
-        },
-      },
-      {
-        dayNumber: 3,
-        title: {
-          es: "Valle de Cocora y reservas comunitarias",
-          en: "Cocora Valley & community reserves",
-        },
-        description: {
-          es: "Caminata guiada en horario sereno por Cocora y encuentro con proyectos locales de conservación del cóndor y palma de cera.",
-          en: "Guided walk during quiet hours in Cocora and meeting with local conservation projects.",
-        },
-      },
-      {
-        dayNumber: 4,
-        title: {
-          es: "De la semilla a la taza en finca regenerativa",
-          en: "From seed to cup on a regenerative farm",
-        },
-        description: {
-          es: "Recorrido por cafetal bajo sombra, recolección simbólica y cata sensorial guiada.",
-          en: "Walk through shade-grown coffee plots, harvest experience, and guided sensory tasting.",
-        },
-      },
-      {
-        dayNumber: 5,
-        title: {
-          es: "Mañana libre y despedida",
-          en: "Free morning & farewell",
-        },
-        description: {
-          es: "Tiempo para disfrutar los jardines de la finca y traslado privado de salida.",
-          en: "Time to enjoy the finca gardens and private departure transfer.",
-        },
-      },
-    ],
-    included: [
-      {
-        es: "4 noches de hospedaje en fincas rurales seleccionadas",
-        en: "4 nights at handpicked rural coffee fincas",
-      },
-      {
-        es: "Todas las experiencias culturales, artesanales y de café",
-        en: "All cultural, artisan, and coffee experiences",
-      },
-      {
-        es: "Transporte privado local y acompañamiento continuo",
-        en: "Private local transport and continuous support",
-      },
-    ],
-    notIncluded: [
-      {
-        es: "Tiquetes aéreos y almuerzos libres no detallados",
-        en: "Flights and unspecified meals",
-      },
-    ],
-    recommendations: {
-      es: "Trae cámara o libreta de viaje: es una ruta ideal para conectar sin afán con la calidez de nuestra gente.",
-      en: "Bring a journal or camera: this route is ideal for unhurried connection with the warmth of local people.",
     },
     priceFrom: null,
     currency: "COP",
