@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-brand-canvas: #F3EFE4;
+  --color-brand-forest: #1E2E15;
+  --color-brand-sand: #B0946B;
+  --font-serif: var(--font-playfair), Georgia, serif;
+  --font-sans: var(--font-jakarta), system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-brand-canvas);
+    color: var(--color-brand-forest);
+    font-family: var(--font-sans);
+  }
+}
