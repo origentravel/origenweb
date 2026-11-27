@@ -1,6 +1,6 @@
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
+import { BrandImage } from "@/components/ui/BrandImage";
 import type { HomePageData } from "@/content";
 import { pickLocalized, type Locale } from "@/lib/i18n/config";
 
@@ -54,12 +54,14 @@ export function HeroSection({ locale, hero }: HeroSectionProps) {
           <source src={hero.videoUrl} />
         </video>
       ) : (
-        <Image
+        <BrandImage
           src={imageUrl}
           alt={imageAlt}
           fill
           priority
           sizes="100vw"
+          spinnerSize="lg"
+          loaderBgClassName="bg-brand-forest"
           className="object-cover object-center"
         />
       )}

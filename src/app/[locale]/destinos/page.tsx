@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, MapPin } from "lucide-react";
+import { BrandImage } from "@/components/ui/BrandImage";
 import { SeedDivider } from "@/components/ui/SeedDivider";
 import { DESTINATIONS } from "@/content";
 import { isValidLocale, pickLocalized, type Locale } from "@/lib/i18n/config";
@@ -61,7 +61,7 @@ export default async function DestinationsPage({
               className="group flex flex-col overflow-hidden rounded-3xl border border-brand-sand/30 bg-white/60 shadow-xs transition hover:-translate-y-1 hover:border-brand-sand hover:shadow-md"
             >
               <div className="relative aspect-[4/3] w-full overflow-hidden">
-                <Image
+                <BrandImage
                   src={dest.heroImage.src}
                   alt={dest.heroImage.alt || name}
                   fill

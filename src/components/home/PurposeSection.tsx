@@ -1,6 +1,6 @@
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
+import { BrandImage } from "@/components/ui/BrandImage";
 import type { HomePageData } from "@/content";
 import { pickLocalized, type Locale } from "@/lib/i18n/config";
 import type { Dictionary } from "@/lib/i18n/dictionaries";
@@ -25,7 +25,7 @@ export function PurposeSection({
       <div className="grid items-center gap-12 lg:grid-cols-12">
         <div className="relative lg:col-span-6">
           <div className="relative aspect-[4/3] w-full overflow-hidden rounded-3xl border border-brand-sand/30 shadow-md">
-            <Image
+            <BrandImage
               src={purpose.image.src}
               alt={purpose.image.alt || title}
               fill

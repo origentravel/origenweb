@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
@@ -13,6 +12,7 @@ import {
 } from "lucide-react";
 import { formatExperiencePrice } from "@/components/experiences/ExperienceCard";
 import { ItineraryAccordion } from "@/components/experiences/ItineraryAccordion";
+import { BrandImage } from "@/components/ui/BrandImage";
 import { SeedDivider } from "@/components/ui/SeedDivider";
 import {
   getAllExperienceSlugs,
@@ -162,12 +162,13 @@ export default async function ExperienceDetailPage({
 
         {/* Imagen principal */}
         <div className="relative mt-8 aspect-[16/9] max-h-[540px] w-full overflow-hidden rounded-3xl border border-brand-sand/35 shadow-md">
-          <Image
+          <BrandImage
             src={experience.coverImage.src}
             alt={experience.coverImage.alt || title}
             fill
             priority
             sizes="(max-width: 1280px) 100vw, 1280px"
+            spinnerSize="lg"
             className="object-cover"
           />
         </div>
@@ -271,11 +272,12 @@ export default async function ExperienceDetailPage({
                     key={idx}
                     className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-brand-sand/30"
                   >
-                    <Image
+                    <BrandImage
                       src={img.src}
                       alt={img.alt || `${title} - ${idx + 1}`}
                       fill
                       sizes="(max-width: 768px) 100vw, 400px"
+                      spinnerSize="md"
                       className="object-cover"
                     />
                   </div>

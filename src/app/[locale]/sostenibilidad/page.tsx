@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Leaf } from "lucide-react";
+import { BrandImage } from "@/components/ui/BrandImage";
 import { SeedDivider } from "@/components/ui/SeedDivider";
 import { TopographicPattern } from "@/components/ui/TopographicPattern";
 import { SUSTAINABILITY_PAGE } from "@/content";
@@ -66,12 +66,13 @@ export default async function SustainabilityPage({
         </div>
 
         <div className="relative mt-10 aspect-[16/9] max-h-[480px] w-full overflow-hidden rounded-3xl border border-brand-sand/35 shadow-md">
-          <Image
+          <BrandImage
             src={SUSTAINABILITY_PAGE.heroImage.src}
             alt={SUSTAINABILITY_PAGE.heroImage.alt || title}
             fill
             priority
             sizes="(max-width: 1280px) 100vw, 1280px"
+            spinnerSize="lg"
             className="object-cover"
           />
         </div>
@@ -91,11 +92,12 @@ export default async function SustainabilityPage({
                 className="overflow-hidden rounded-3xl border border-brand-sand/35 bg-white/60 shadow-xs"
               >
                 <div className="relative aspect-[16/10] w-full">
-                  <Image
+                  <BrandImage
                     src={item.image.src}
                     alt={item.image.alt || itemTitle}
                     fill
                     sizes="(max-width: 768px) 100vw, 600px"
+                    spinnerSize="md"
                     className="object-cover"
                   />
                   {metric && (

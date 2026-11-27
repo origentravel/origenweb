@@ -1,5 +1,5 @@
-import Image from "next/image";
 import { Star } from "lucide-react";
+import { BrandImage } from "@/components/ui/BrandImage";
 import type { Testimonial } from "@/content";
 import { pickLocalized, type Locale } from "@/lib/i18n/config";
 import type { Dictionary } from "@/lib/i18n/dictionaries";
@@ -52,11 +52,12 @@ export function TestimonialsSection({
               <div className="mt-6 flex items-center gap-3 border-t border-brand-sand/20 pt-4">
                 {item.avatar && (
                   <div className="relative h-10 w-10 overflow-hidden rounded-full border border-brand-sand/40">
-                    <Image
+                    <BrandImage
                       src={item.avatar.src}
                       alt={item.travelerName}
                       fill
                       sizes="40px"
+                      spinnerSize="sm"
                       className="object-cover"
                     />
                   </div>

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
+import { BrandImage } from "@/components/ui/BrandImage";
 import { SeedDivider } from "@/components/ui/SeedDivider";
 import { ABOUT_PAGE } from "@/content";
 import { isValidLocale, pickLocalized, type Locale } from "@/lib/i18n/config";
@@ -61,12 +61,13 @@ export default async function AboutPage({
         </div>
 
         <div className="relative mt-10 aspect-[16/9] max-h-[480px] w-full overflow-hidden rounded-3xl border border-brand-sand/35 shadow-md">
-          <Image
+          <BrandImage
             src={ABOUT_PAGE.heroImage.src}
             alt={ABOUT_PAGE.heroImage.alt || title}
             fill
             priority
             sizes="(max-width: 1280px) 100vw, 1280px"
+            spinnerSize="lg"
             className="object-cover"
           />
         </div>
@@ -91,11 +92,12 @@ export default async function AboutPage({
                 className="overflow-hidden rounded-3xl border border-brand-sand/35 bg-white/60 shadow-xs"
               >
                 <div className="relative aspect-[16/10] w-full">
-                  <Image
+                  <BrandImage
                     src={person.photo.src}
                     alt={person.photo.alt || person.name}
                     fill
                     sizes="(max-width: 768px) 100vw, 600px"
+                    spinnerSize="md"
                     className="object-cover"
                   />
                 </div>

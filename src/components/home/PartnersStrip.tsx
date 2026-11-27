@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { BrandImage } from "@/components/ui/BrandImage";
 import type { Partner } from "@/content";
 import type { Dictionary } from "@/lib/i18n/dictionaries";
 
@@ -22,11 +22,12 @@ export function PartnersStrip({ dict, partners }: PartnersStripProps) {
           {partners.map((partner) => {
             const content = (
               <div className="relative h-12 w-36 opacity-80 grayscale transition hover:opacity-100 hover:grayscale-0">
-                <Image
+                <BrandImage
                   src={partner.logo.src}
                   alt={partner.logo.alt || partner.name}
                   fill
                   sizes="144px"
+                  spinnerSize="sm"
                   className="object-contain"
                 />
               </div>

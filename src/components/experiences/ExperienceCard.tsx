@@ -1,6 +1,6 @@
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Clock, Sparkles } from "lucide-react";
+import { BrandImage } from "@/components/ui/BrandImage";
 import type { Experience } from "@/content";
 import { pickLocalized, type Locale } from "@/lib/i18n/config";
 import type { Dictionary } from "@/lib/i18n/dictionaries";
@@ -56,7 +56,7 @@ export function ExperienceCard({
         href={`/${locale}/experiencias/${experience.slug}`}
         className="relative aspect-[4/3] w-full overflow-hidden bg-brand-forest/10"
       >
-        <Image
+        <BrandImage
           src={experience.coverImage.src}
           alt={experience.coverImage.alt || title}
           fill
