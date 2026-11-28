@@ -8,6 +8,7 @@ import type { Locale } from "@/lib/i18n/config";
 import type { Dictionary } from "@/lib/i18n/dictionaries";
 import { buildWhatsAppUrl } from "@/lib/whatsapp";
 import { BrandLogo } from "@/components/ui/BrandLogo";
+import { FlagIcon } from "@/components/ui/FlagIcon";
 import { TopographicPattern } from "@/components/ui/TopographicPattern";
 
 interface NavbarProps {
@@ -123,7 +124,7 @@ export function Navbar({
 
           <div className="hidden items-center gap-4 lg:flex">
             <div
-              className={`flex items-center rounded-full border px-2 py-1 text-xs font-medium ${
+              className={`flex items-center gap-1 rounded-full border p-1 text-xs font-medium ${
                 useTransparent
                   ? "border-brand-canvas/30 text-brand-canvas"
                   : "border-brand-forest/20 text-brand-forest"
@@ -131,23 +132,29 @@ export function Navbar({
             >
               <Link
                 href={locale === "es" ? pathname : switchedPath}
-                className={`px-2 py-0.5 rounded-full transition ${
+                aria-label="Español"
+                title="Español"
+                className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 transition ${
                   locale === "es"
                     ? "bg-brand-sand text-brand-canvas"
-                    : "opacity-75 hover:opacity-100"
+                    : "opacity-80 hover:opacity-100"
                 }`}
               >
-                ES
+                <FlagIcon locale="es" className="h-4 w-4" />
+                <span>ES</span>
               </Link>
               <Link
                 href={locale === "en" ? pathname : switchedPath}
-                className={`px-2 py-0.5 rounded-full transition ${
+                aria-label="English"
+                title="English"
+                className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 transition ${
                   locale === "en"
                     ? "bg-brand-sand text-brand-canvas"
-                    : "opacity-75 hover:opacity-100"
+                    : "opacity-80 hover:opacity-100"
                 }`}
               >
-                EN
+                <FlagIcon locale="en" className="h-4 w-4" />
+                <span>EN</span>
               </Link>
             </div>
 
@@ -162,13 +169,15 @@ export function Navbar({
           <div className="flex items-center gap-3 lg:hidden">
             <Link
               href={switchedPath}
-              className={`rounded-full border px-3 py-1 text-xs font-semibold uppercase ${
+              aria-label={targetLocale === "es" ? "Cambiar a Español" : "Switch to English"}
+              className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-xs font-semibold uppercase ${
                 useTransparent
                   ? "border-brand-canvas/40 text-brand-canvas"
                   : "border-brand-forest/25 text-brand-forest"
               }`}
             >
-              {targetLocale}
+              <FlagIcon locale={targetLocale} className="h-4 w-4" />
+              <span>{targetLocale}</span>
             </Link>
             <button
               type="button"

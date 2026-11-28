@@ -1,8 +1,7 @@
-import { Suspense } from "react";
 import type { Metadata } from "next";
 import { ExperienceCatalog } from "@/components/experiences/ExperienceCatalog";
 import { SeedDivider } from "@/components/ui/SeedDivider";
-import { DESTINATIONS, EXPERIENCES } from "@/content";
+import { EXPERIENCES } from "@/content";
 import { isValidLocale, type Locale } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/dictionaries";
 
@@ -46,20 +45,11 @@ export default async function ExperiencesPage({
 
       <SeedDivider className="my-10" />
 
-      <Suspense
-        fallback={
-          <div className="rounded-2xl border border-brand-sand/30 bg-white/50 p-12 text-center text-sm text-brand-forest/65">
-            ...
-          </div>
-        }
-      >
-        <ExperienceCatalog
-          locale={locale}
-          dict={dict.experiences}
-          experiences={EXPERIENCES}
-          destinations={DESTINATIONS}
-        />
-      </Suspense>
+      <ExperienceCatalog
+        locale={locale}
+        dict={dict.experiences}
+        experiences={EXPERIENCES}
+      />
     </div>
   );
 }

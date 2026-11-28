@@ -104,7 +104,7 @@ export function Footer({
                   {destinations.slice(0, 4).map((dest) => (
                     <li key={dest.id}>
                       <Link
-                        href={`/${locale}/experiencias?destino=${dest.slug}`}
+                        href={`/${locale}/destinos#${dest.slug}`}
                         className="hover:text-brand-sand"
                       >
                         {pickLocalized(dest.name, locale)}
@@ -129,12 +129,6 @@ export function Footer({
                 {dict.footer.rntLabel}:{" "}
                 <span className="font-semibold text-brand-canvas">
                   {settings.legalInfo.rnt}
-                </span>
-              </p>
-              <p>
-                {dict.footer.nitLabel}:{" "}
-                <span className="font-semibold text-brand-canvas">
-                  {settings.legalInfo.nit}
                 </span>
               </p>
               <p>

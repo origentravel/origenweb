@@ -43,12 +43,16 @@ export const EXPERIENCES: Experience[] = [
         alt: "Mañana de bienestar en finca cafetera del Quindío",
       },
       {
-        src: "/images/hero-cocora.jpg",
-        alt: "Contemplación al amanecer en el Valle de Cocora",
+        src: "/images/real/valle-cocora.jpg",
+        alt: "Panorámica del Valle de Cocora en el Quindío",
       },
       {
-        src: "/images/destino-quindio.jpg",
-        alt: "Arquitectura tradicional entre cafetales del Eje Cafetero",
+        src: "/images/real/salento.jpg",
+        alt: "Calle Real y balcones tradicionales en Salento, Quindío",
+      },
+      {
+        src: "/images/real/cafe-metodos-chemex.jpg",
+        alt: "Preparación de café de especialidad en método Chemex",
       },
     ],
     summary: {
@@ -139,8 +143,8 @@ export const EXPERIENCES: Experience[] = [
   {
     id: "exp-cultura-cafetera",
     title: {
-      es: "Ruta del Café en el Eje Cafetero: Parque del Café, Fincas y Métodos",
-      en: "Coffee Axis Route: Parque del Café, Fincas & Brewing Methods",
+      es: "Ruta del Café en el Eje Cafetero: Fincas, Tradición y Métodos",
+      en: "Coffee Axis Route: Fincas, Tradition & Brewing Methods",
     },
     slug: "raices-del-cafe-quindio",
     destination: {
@@ -165,22 +169,34 @@ export const EXPERIENCES: Experience[] = [
     immersionLevel: "profunda",
     isFeatured: true,
     coverImage: {
-      src: "/images/destino-quindio.jpg",
-      alt: "Finca cafetera tradicional del Quindío en el corazón del Eje Cafetero",
+      src: "/images/real/cafe-metodos-chemex.jpg",
+      alt: "Método de preparación Chemex para café de especialidad colombiano",
     },
     gallery: [
       {
-        src: "/images/destino-quindio.jpg",
-        alt: "Paisaje Cultural Cafetero del Quindío",
+        src: "/images/real/cafe-metodos-v60.jpg",
+        alt: "Estación de café de especialidad con método filtrado V60",
       },
       {
-        src: "/images/hero-cocora.jpg",
-        alt: "Palmas de cera en Salento y Valle de Cocora",
+        src: "/images/real/cafe-colombia-grano.jpg",
+        alt: "Cerezas de café en finca tradicional de Colombia",
+      },
+      {
+        src: "/images/real/salento.jpg",
+        alt: "Arquitectura antigua cafetera en Salento, Quindío",
+      },
+      {
+        src: "/images/real/filandia.jpg",
+        alt: "Parque principal y casas tradicionales en Filandia, Quindío",
+      },
+      {
+        src: "/images/real/buenavista.jpg",
+        alt: "Tradición y Jeep Willys en Buenavista, Quindío",
       },
     ],
     summary: {
-      es: "Inmersión completa en el Quindío como parte esencial del Eje Cafetero: recorrido del café en fincas tradicionales, jornada en el Parque del Café, cata en tiendas de café de especialidad con distintos métodos de preparación y visita a Salento, Filandia y Buenavista.",
-      en: "Complete immersion in Quindío as the heart of Colombia's Coffee Axis: farm-to-cup coffee tour, visit to Parque del Café, specialty coffee shop tastings across brewing methods, and heritage towns Salento, Filandia, and Buenavista.",
+      es: "Inmersión completa en el Quindío como parte esencial del Eje Cafetero: recorrido del café en fincas tradicionales, oficios artesanales, cata en tiendas de café de especialidad con distintos métodos de preparación y visita a Salento, Filandia y Buenavista.",
+      en: "Complete immersion in Quindío as the heart of Colombia's Coffee Axis: farm-to-cup coffee tour, artisan traditions, specialty coffee shop tastings across brewing methods, and heritage towns Salento, Filandia, and Buenavista.",
     },
     itinerary: [
       {
@@ -208,12 +224,12 @@ export const EXPERIENCES: Experience[] = [
       {
         dayNumber: 3,
         title: {
-          es: "Parque del Café e historia viva del Eje Cafetero",
-          en: "Parque del Café & living history of the Coffee Axis",
+          es: "Oficios tradicionales, cultura e historia viva del Eje Cafetero",
+          en: "Traditional crafts, culture & living history of the Coffee Axis",
         },
         description: {
-          es: "Día dedicado al emblemático Parque del Café en Montenegro, Quindío: museos del café, senderos botánicos, arquitectura tradicional cafetera, espectáculos culturales y atracciones rodeadas de paisaje verde.",
-          en: "Full day at the iconic Parque del Café in Montenegro, Quindío: coffee museums, botanical trails, traditional coffee-region architecture, cultural shows, and scenic attractions.",
+          es: "Encuentro con artesanos quindianos en talleres de cerámica y cestería en fibra natural, historia de la arquitectura tradicional cafetera y cocina típica preparada en fogón campesino.",
+          en: "Meet Quindío artisans in ceramics and natural-fiber basketry workshops, explore the history of traditional coffee-region architecture, and savor countryside cuisine.",
         },
       },
       {
@@ -245,8 +261,8 @@ export const EXPERIENCES: Experience[] = [
         en: "4 nights at handpicked rural coffee fincas",
       },
       {
-        es: "Entrada al Parque del Café, recorrido del café y cata de métodos",
-        en: "Parque del Café admission, coffee farm tour & brewing methods tasting",
+        es: "Recorrido del café en finca, talleres locales y cata de métodos",
+        en: "Coffee farm tour, local workshops & brewing methods tasting",
       },
       {
         es: "Ruta por Salento, Valle de Cocora, Filandia y Buenavista",
@@ -303,6 +319,10 @@ export const EXPERIENCES: Experience[] = [
       {
         src: "/images/sostenibilidad-naturaleza.jpg",
         alt: "Reserva natural de bosque de niebla en Colombia",
+      },
+      {
+        src: "/images/real/colibri.jpg",
+        alt: "Avistamiento de colibríes y fauna nativa en el Quindío",
       },
       {
         src: "/images/exp-quindio-mujeres.jpg",

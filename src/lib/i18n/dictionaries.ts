@@ -149,7 +149,7 @@ const es: Dictionary = {
     partnersTitle: "Aliados y anfitriones locales",
   },
   experiences: {
-    eyebrow: "Catálogo Curado",
+    eyebrow: "Catálogo",
     title: "Experiencias diseñadas con propósito",
     subtitle:
       "Recorridos íntimos en el Quindío y Colombia para mujeres que viajan solas, grupos de bienestar y almas en busca de reconexión auténtica.",
@@ -304,7 +304,7 @@ const en: Dictionary = {
     partnersTitle: "Local partners & hosts",
   },
   experiences: {
-    eyebrow: "Curated Collection",
+    eyebrow: "Collection",
     title: "Purpose-driven experiences",
     subtitle:
       "Intimate journeys across Quindío and Colombia crafted for solo female travelers, wellness groups, and mindful explorers.",

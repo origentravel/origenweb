@@ -35,10 +35,8 @@ export default async function LocalizedHomePage({
       <HeroSection locale={locale} hero={HOME_PAGE.hero} />
 
       <EssencePillars
-        locale={locale}
         title={pickLocalized(HOME_PAGE.essenceSectionTitle, locale)}
         manifesto={pickLocalized(HOME_PAGE.essenceManifesto, locale)}
-        pillars={HOME_PAGE.essencePillars}
       />
 
       <FeaturedExperiences

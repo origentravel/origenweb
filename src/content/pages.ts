@@ -33,8 +33,8 @@ export const SUSTAINABILITY_PAGE: SustainabilityPageData = {
         en: "1 journey = 1 living seed",
       },
       image: {
-        src: "/images/sostenibilidad-naturaleza.jpg",
-        alt: "Conservación de bosques nativos y fuentes hídricas",
+        src: "/images/real/colibri.jpg",
+        alt: "Colibrí en reserva natural y conservación de fauna del Quindío",
       },
     },
     {

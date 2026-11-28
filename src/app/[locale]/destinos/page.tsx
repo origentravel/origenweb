@@ -58,7 +58,8 @@ export default async function DestinationsPage({
           return (
             <article
               key={dest.id}
-              className="group flex flex-col overflow-hidden rounded-3xl border border-brand-sand/30 bg-white/60 shadow-xs transition hover:-translate-y-1 hover:border-brand-sand hover:shadow-md"
+              id={dest.slug}
+              className="group flex scroll-mt-28 flex-col overflow-hidden rounded-3xl border border-brand-sand/30 bg-white/60 shadow-xs transition hover:-translate-y-1 hover:border-brand-sand hover:shadow-md"
             >
               <div className="relative aspect-[4/3] w-full overflow-hidden">
                 <BrandImage
